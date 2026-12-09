@@ -606,6 +606,7 @@ test('profile editor stays centered and usable on desktop and mobile', async ({ 
   for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 }, { width: 900, height: 500 }]) {
     await page.setViewportSize(viewport);
     const dialog = page.locator('#profile-edit-dialog');
+    await expect(dialog).toBeVisible();
     const box = await dialog.boundingBox();
     expect(Math.abs(box.x + box.width / 2 - viewport.width / 2)).toBeLessThan(2);
     expect(Math.abs(box.y + box.height / 2 - viewport.height / 2), JSON.stringify({ viewport, box })).toBeLessThan(2);

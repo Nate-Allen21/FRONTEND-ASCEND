@@ -86,3 +86,81 @@ body[data-theme='light'] .system-popup { background: #f7f9ff !important; color: 
   #app-shell .topbar-actions .streak-badge { gap: 4px; white-space: nowrap; overflow: hidden; }
   #app-shell .topbar-actions .streak-badge #streak-val { display: inline; font-size: .75rem; }
 }
+
+/* Keep light mode neutral while allowing the selected palette to drive accents. */
+body[data-theme='light'] {
+  color-scheme: light;
+  background: #f5f5f5 !important;
+}
+body[data-theme='light']:has(#app-shell:not(.d-none)) { background: #f5f5f5 !important; }
+body[data-theme='light'] #app-shell {
+  --text-primary: #202124;
+  --text-secondary: #50545a;
+  --text-muted: #70757d;
+  --border-dim: rgba(32, 33, 36, .12);
+  --shell-line: rgba(32, 33, 36, .12);
+  --shell-glass: linear-gradient(145deg, rgba(255,255,255,.96), rgba(250,250,250,.92));
+  color: #202124;
+  background: radial-gradient(ellipse at 84% 4%, rgba(var(--accent-rgb), .07), transparent 36%), #f5f5f5 !important;
+}
+body[data-theme='light'] #app-shell :is(.ascend-topbar, .sidebar, .mobile-tabbar) {
+  color: #202124 !important;
+  background: rgba(255,255,255,.94) !important;
+  border-color: rgba(32, 33, 36, .12) !important;
+  box-shadow: 0 12px 32px rgba(32, 33, 36, .08) !important;
+}
+body[data-theme='light'] #app-shell :is(.evolution-hero, .system-summary-card, .feature-panel, .player-card, .stat-panel, .mini-card, .status-subcard, .pillar-card, .mission-card, .shop-item, .calendar-screen, .calendar-month-panel, .calendar-agenda-panel, .agenda-item, .ascend-ai-main, .ascend-ai-aside, .ranking-list, .inventory-card, .vault-card, .system-popup, .command-dialog, .ascend-help-dialog, .level-up-card, .customization-dialog, .planner-panel, .training-plan-panel, .timer-panel, .calendar-config-panel, .training-day-card, .routine-settings, .store-cosmetic-card) {
+  color: #202124;
+  background: rgba(255,255,255,.94) !important;
+  border-color: rgba(32, 33, 36, .12) !important;
+  box-shadow: 0 12px 32px rgba(32, 33, 36, .07), inset 0 1px rgba(255,255,255,.9) !important;
+}
+body[data-theme='light'] #app-shell .evolution-hero {
+  background: radial-gradient(ellipse at 78% 50%, rgba(var(--accent-rgb), .08), transparent 44%), linear-gradient(135deg, #fff, #f7f7f7) !important;
+  border-color: rgba(var(--accent-rgb), .28) !important;
+}
+body[data-theme='light'] #app-shell .evolution-hero :is(.hero-copy h1, .hero-copy p) { color: #202124 !important; }
+body[data-theme='light'] #app-shell .ascend-profile-heading h1 { color: #172943 !important; }
+body[data-theme='light'] #app-shell .evolution-hero .hero-copy h1 span {
+  color: var(--accent) !important;
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+body[data-theme='light'] #app-shell .evolution-hero :is(.hero-copy .ascend-eyebrow, #daily-progress-label) { color: var(--accent) !important; }
+body[data-theme='light'] #app-shell :is(.section-title, .feature-title, .system-summary-title, .planner-headline, .player-name, .calendar-month-title, .calendar-screen h1, .calendar-screen h2, .calendar-screen h3) { color: #202124 !important; }
+body[data-theme='light'] #app-shell :is(.hero-copy p, .feature-copy, .system-summary-copy, .page-intro, .stat-description, .mission-description, .calendar-screen p, .pomodoro-guide p) { color: #555b63 !important; }
+body[data-theme='light'] #app-shell :is(.auth-input, input:not([type='checkbox']):not([type='range']):not([type='radio']), select, textarea) {
+  color: #202124 !important;
+  background: #fff !important;
+  border-color: rgba(32, 33, 36, .18) !important;
+}
+body[data-theme='light'] #app-shell :is(.sidebar-link, .mobile-nav-link) { color: #50545a !important; }
+body[data-theme='light'] #app-shell :is(.sidebar-link:hover, .sidebar-link.active, .mobile-nav-link.active) {
+  color: var(--accent) !important;
+  background: rgba(var(--accent-rgb), .09) !important;
+  border-color: rgba(var(--accent-rgb), .28) !important;
+}
+body[data-theme='light'] #app-shell :is(.btn-timer, .auth-tab, .command-trigger, .streak-badge, .coins-badge, .calendar-configure, .calendar-screen-actions .btn-timer, .focus-presets button, .planner-day-option, .theme-preset) {
+  color: #40444a;
+  background: #fff !important;
+  border-color: rgba(32, 33, 36, .14) !important;
+}
+body[data-theme='light'] #app-shell :is(.btn-timer:hover, .auth-tab.active, .focus-presets button[aria-pressed='true'], .theme-preset.is-selected) {
+  color: var(--accent) !important;
+  background: rgba(var(--accent-rgb), .09) !important;
+  border-color: rgba(var(--accent-rgb), .42) !important;
+}
+body[data-theme='light'] #app-shell :is(.pomodoro-guide, .planner-training-block, .calendar-task, .popup-reward-chip, .system-chip, .debuff-pill) {
+  color: #40444a;
+  background: rgba(var(--accent-rgb), .07) !important;
+  border-color: rgba(var(--accent-rgb), .20) !important;
+}
+body[data-theme='light'] #app-shell :is(.pomodoro-guide h2, .pomodoro-guide p) { color: #40444a !important; }
+body[data-theme='light'] #app-shell :is(#view-missions, #view-training, #view-studies) .module-heading {
+  background: linear-gradient(110deg, #fff, #f7f7f7) !important;
+  border-color: rgba(var(--accent-rgb), .24) !important;
+}
+body[data-theme='light'] #app-shell :is(#view-missions, #view-training, #view-studies) .module-heading :is(.section-title, .ascend-eyebrow) { color: var(--accent) !important; }
+body[data-theme='light'] #app-shell .calendar-day-cell--today,
+body[data-theme='light'] #app-shell .calendar-day-cell--selected { background: rgba(var(--accent-rgb), .12) !important; border-color: var(--accent) !important; }
+body[data-theme='light'] #app-shell .calendar-day-cell--today .calendar-day-number { color: #fff !important; }
