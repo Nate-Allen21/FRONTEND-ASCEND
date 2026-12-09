@@ -16,7 +16,7 @@
 #auth-screen .auth-panel {
   grid-area: panel; z-index: 4; width: 100%; max-width: 490px; min-width: 0; padding: 0;
   background: none !important; border: 0 !important; box-shadow: none !important;
-  backdrop-filter: none; -webkit-backdrop-filter: none; animation: none;
+  backdrop-filter: none; -webkit-backdrop-filter: none; animation: none; border-radius: 0;
 }
 #auth-screen .auth-panel::before { display: none; }
 #auth-screen .auth-panel-topline { margin-bottom: 25px; color: #d4cddd; font-size: .64rem; }
