@@ -164,3 +164,13 @@ body[data-theme='light'] #app-shell :is(#view-missions, #view-training, #view-st
 body[data-theme='light'] #app-shell .calendar-day-cell--today,
 body[data-theme='light'] #app-shell .calendar-day-cell--selected { background: rgba(var(--accent-rgb), .12) !important; border-color: var(--accent) !important; }
 body[data-theme='light'] #app-shell .calendar-day-cell--today .calendar-day-number { color: #fff !important; }
+body[data-theme='light'] #app-shell .hero-characters { opacity: 1 !important; }
+body[data-theme='light'] #app-shell :is(.auth-submit, .hero-actions .auth-submit, .btn-complete, .btn-start) {
+  color: var(--accent-contrast, #fff) !important;
+  background: linear-gradient(110deg, color-mix(in srgb, var(--accent) 30%, #fff), var(--accent) 58%, color-mix(in srgb, var(--accent) 76%, #fff)) !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 12px 30px rgba(var(--accent-rgb), .22), inset 0 1px rgba(255,255,255,.55) !important;
+}
+body[data-theme='light'] #app-shell :is(.auth-submit, .hero-actions .auth-submit, .btn-complete, .btn-start):hover {
+  box-shadow: 0 16px 38px rgba(var(--accent-rgb), .32), inset 0 1px rgba(255,255,255,.55) !important;
+}

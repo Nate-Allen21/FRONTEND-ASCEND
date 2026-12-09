@@ -126,6 +126,14 @@ test('appearance presets and zero glow persist without losing the light theme', 
   await expect(page.locator('body')).toHaveAttribute('data-theme', 'light');
   await page.reload();
   await expect(page.locator('body')).toHaveAttribute('data-theme', 'light');
+  const lightPalette = await page.evaluate(() => ({
+    accent: getComputedStyle(document.querySelector('#app-shell')).getPropertyValue('--accent').trim(),
+    buttonBackground: getComputedStyle(document.querySelector('#view-status .hero-actions .auth-submit')).backgroundImage,
+    characterOpacity: getComputedStyle(document.querySelector('#view-status .hero-characters')).opacity
+  }));
+  expect(lightPalette.accent).toBe('#b900ff');
+  expect(lightPalette.buttonBackground).toContain('185');
+  expect(lightPalette.characterOpacity).toBe('1');
   expect(errors).toEqual([]);
 });
 

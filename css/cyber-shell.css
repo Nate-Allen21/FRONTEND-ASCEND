@@ -309,8 +309,6 @@ body[data-theme='light'] #app-shell {
   --text-primary: #172943;
   --text-secondary: #4c607a;
   --text-muted: #687d98;
-  --accent: #315fe8;
-  --accent-rgb: 49, 95, 232;
   --shell-line: rgba(57, 91, 145, .17);
   --shell-glass: linear-gradient(145deg, #ffffff, #f4f7fc);
   color: var(--text-primary);
@@ -357,10 +355,10 @@ body[data-theme='light'] #app-shell :is(.ascend-profile-metrics, .ascend-profile
 }
 body[data-theme='light'] #app-shell :is(.ascend-profile-tabs button, .ascend-profile-post-form label, .ascend-profile-friend, .ascend-profile-search-label) { color: #4c607a !important; }
 body[data-theme='light'] #app-shell .ascend-profile-tabs button:hover,
-body[data-theme='light'] #app-shell .ascend-profile-tabs button.is-active { color: #244bc4 !important; }
+body[data-theme='light'] #app-shell .ascend-profile-tabs button.is-active { color: var(--accent) !important; }
 body[data-theme='light'] #app-shell :is(.sidebar-link, .nav-section-label) { color: #4c607a !important; }
-body[data-theme='light'] #app-shell .sidebar-link:hover { color: #244bc4 !important; background: rgba(49, 95, 232, .08) !important; }
-body[data-theme='light'] #app-shell .sidebar-link.active { color: #244bc4 !important; }
+body[data-theme='light'] #app-shell .sidebar-link:hover { color: var(--accent) !important; background: rgba(var(--accent-rgb), .08) !important; }
+body[data-theme='light'] #app-shell .sidebar-link.active { color: var(--accent) !important; }
 body[data-theme='light'] #app-shell .user-profile-trigger {
   color: #405570 !important;
   border-color: rgba(57, 91, 145, .18) !important;
@@ -379,13 +377,13 @@ body[data-theme='light'] #app-shell :is(.auth-input, input:not([type='checkbox']
   box-shadow: inset 0 1px 2px rgba(38, 57, 91, .04) !important;
 }
 body[data-theme='light'] #app-shell :is(.auth-input, input:not([type='checkbox']):not([type='range']):not([type='radio']), select, textarea)::placeholder { color: #71839b !important; }
-body[data-theme='light'] #app-shell :is(.system-summary-kicker, .feature-kicker, .ascend-eyebrow, .exp-label, .section-kicker, .stat-label) { color: #315fe8 !important; }
+body[data-theme='light'] #app-shell :is(.system-summary-kicker, .feature-kicker, .ascend-eyebrow, .exp-label, .section-kicker, .stat-label) { color: var(--accent) !important; }
 body[data-theme='light'] #app-shell :is(.system-summary-copy, .feature-copy, .ascend-profile-side-card .ascend-profile-section-heading h2, .ascend-profile-heading h1, .ascend-profile-post-meta strong, .ascend-profile-achievement-copy strong) { text-shadow: none !important; }
 body[data-theme='light'] { color-scheme: light; }
-body[data-theme='light'] #app-shell .sidebar-link:hover { border-color: rgba(49, 95, 232, .14) !important; }
+body[data-theme='light'] #app-shell .sidebar-link:hover { border-color: rgba(var(--accent-rgb), .14) !important; }
 body[data-theme='light'] #app-shell .auth-tab.active,
 body[data-theme='light'] #app-shell .focus-presets button[aria-pressed='true'],
-body[data-theme='light'] #app-shell .theme-preset.is-selected { color: #244bc4 !important; }
+body[data-theme='light'] #app-shell .theme-preset.is-selected { color: var(--accent) !important; }
 body[data-theme='light'] #app-shell .sidebar-footer,
 body[data-theme='light'] #app-shell .sidebar-header,
 body[data-theme='light'] #app-shell .system-popup,
